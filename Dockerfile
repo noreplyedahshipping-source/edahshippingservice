@@ -1,6 +1,6 @@
 FROM node:22-bookworm-slim
 
-WORKDIR /app
+WORKDIR /app.js
 ENV NODE_ENV=production
 
 COPY package.json package-lock.json ./
