@@ -1,0 +1,26 @@
+{
+  "name": "edah-core-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EDAH Shipping API with Firestore persistence in production",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4",
+    "qr-scanner": "^1.4.2",
+    "tesseract.js": "^7.0.0",
+    "web-push": "^4.0.0"
+  }
+}
+

@@ -1,0 +1,4 @@
+node_modules/
+data/*.tmp
+data/push_subscriptions.json
+.env
