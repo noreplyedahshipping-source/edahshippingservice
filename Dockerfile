@@ -6,7 +6,7 @@ ENV NODE_ENV=production
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev
 
-COPY src ./src
+COPY src ./src/app
 COPY data/funds.js ./data/funds.js
 COPY server.js ./server.js
 
